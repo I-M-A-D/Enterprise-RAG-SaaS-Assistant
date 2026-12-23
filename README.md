@@ -40,11 +40,8 @@ Instead of manually searching through long runbooks during an outage or onboardi
    ```bash
    python -m venv .venv
    
-   # Windows:
-   .venv\Scripts\activate
-   
-   # Mac/Linux:
-   source .venv/bin/activate
+   # Windows: .venv\Scripts\activate
+   # Mac/Linux: source .venv/bin/activate
 
    pip install -r requirements.txt
 
