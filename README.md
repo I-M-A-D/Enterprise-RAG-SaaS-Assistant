@@ -61,7 +61,7 @@ Instead of manually searching through long runbooks during an outage or onboardi
    ```bash
    uvicorn main:app --reload
    
-Open "http://127.0.0---" in your browser to test the interactive API.
+Open "http://127.0.0.---" in your browser to test the interactive API.
 
 
 
