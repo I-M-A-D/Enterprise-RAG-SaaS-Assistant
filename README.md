@@ -9,6 +9,7 @@ Instead of manually searching through long runbooks during an outage or onboardi
 
 # How it works :
 
+```text
 [User Question] 
       │
       ▼
@@ -25,7 +26,7 @@ Instead of manually searching through long runbooks during an outage or onboardi
       │
       ▼
 [Telemetry Logger (MongoDB / Local JSON)] ──> Tracks latency, tokens & relevance
-
+```
 
 
 # How to Run Locally :
