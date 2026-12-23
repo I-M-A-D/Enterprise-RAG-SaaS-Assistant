@@ -40,8 +40,11 @@ Instead of manually searching through long runbooks during an outage or onboardi
    ```bash
    python -m venv .venv
    
-   # Windows: .venv\Scripts\activate
-   # Mac/Linux: source .venv/bin/activate
+   # Windows:
+   .venv\Scripts\activate
+   
+   # Mac/Linux:
+   source .venv/bin/activate
 
    pip install -r requirements.txt
 
@@ -69,6 +72,3 @@ Open "http://127.0.0.---" in your browser to test the interactive API.
 <img width="1920" height="1080" alt="Screenshot (1376)" src="https://github.com/user-attachments/assets/4c7b9a97-ebf2-4632-8489-0fb1b4385801" />
 <img width="1920" height="1080" alt="Screenshot (1377)" src="https://github.com/user-attachments/assets/fa7626eb-d229-4cf6-9476-b7cf883e2f92" />
 <img width="1920" height="1080" alt="Screenshot (1380)" src="https://github.com/user-attachments/assets/3d211458-be0d-4ca5-902d-4206a257aefe" />
-
-
-
