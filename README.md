@@ -29,7 +29,7 @@ Instead of manually searching through long runbooks during an outage or onboardi
 ```
 
 
-# How to Run Locally :
+# How to run locally :
 
 1. *Clone the repository:*
    ```bash
